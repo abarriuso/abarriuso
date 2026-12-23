@@ -4,8 +4,8 @@
 
 **Desarrollador web** · Técnico Superior en DAM
 
-Construyo aplicaciones web y las llevo a producción cuidando el rendimiento,
-la accesibilidad y el SEO. Despliego y mantengo mi propia infraestructura.
+Hago aplicaciones web y las pongo en producción. Me fijo en el rendimiento, la
+accesibilidad y el SEO, y mantengo los servidores donde corren mis proyectos.
 
 [LinkedIn](https://www.linkedin.com/in/adri%C3%A1n-barriuso/)
 

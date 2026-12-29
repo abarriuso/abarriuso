@@ -4,8 +4,8 @@
 
 **Web developer** · Higher Technician in Multiplatform Application Development (DAM)
 
-I build web applications and take them to production, with care for
-performance, accessibility and SEO. I deploy and run my own infrastructure.
+I make web applications and put them in production. I pay attention to
+performance, accessibility and SEO, and I run the servers my projects live on.
 
 [LinkedIn](https://www.linkedin.com/in/adri%C3%A1n-barriuso/)
 
